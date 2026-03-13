@@ -1,0 +1,336 @@
+@font-face{
+    font-family: font;
+    src: url(../GoogleSansFlex-VariableFont_GRAD\,ROND\,opsz\,slnt\,wdth\,wght.ttf);
+}
+
+body{
+    margin: 0;
+}
+
+header{
+    width: 100%;
+    height: 90px;
+    font-family: font;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+header h1{
+    font-size: 40px;
+    letter-spacing: 1px;
+    color: rgb(181, 175, 147);
+    font-weight: 400;
+    align-self: center;
+    margin-left: 90px;
+    margin-right: 730px;
+}
+
+header a{
+    font-size: 23px;
+    text-decoration: none;
+}
+
+header .home{
+    color: rgb(57, 57, 57);
+}
+
+header .team{
+    color: rgb(181, 175, 147);
+}
+
+header .gallery{
+    color: rgb(47, 47, 47);
+    margin-right: 90px;
+}
+
+.conteiner1{
+    width: 100%;
+    font-family: font;
+    display: flex;
+    gap: 10px;
+}
+
+.conteiner1 .div1{
+    width: 590px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-left: 100px;
+    padding-bottom: 80px;
+}
+
+.conteiner1 h2{
+    width: 590px;
+    font-size: 60px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    padding-left: 10px;
+}
+
+.conteiner1 h1{
+    width: 590px;
+    font-size: 80px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-top: 25px;
+}
+
+.conteiner1 button{
+    width: 430px;
+    height: 100px;
+    padding: 30px 25px;
+    font-size: 27px;
+    font-weight: 600;
+    align-self: flex-start;
+    border-radius: 20px;
+    border: none;
+    background-color: black;
+    color: white;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.conteiner1 .div2{
+    width: 730px;
+    height: 882px;
+    background-image: url(../photos/photo2.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px 0 0 30px ;
+}
+
+.conteiner2{
+    width: 100%;
+    font-family: font;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 20px;
+    background-color: rgb(157, 150, 112);
+    padding-bottom: 70px;
+}
+
+.conteiner2 h1{
+    font-size: 90px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.conteiner2 .div1{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.conteiner2 .item1{
+    width: 438px;
+    height: 658px;
+    background-image: url(../photos/photo14.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+}
+
+.conteiner2 .item2{
+    width: 458px;
+    height: 658px;
+    background-image: url(../photos/photo15.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+}
+
+.conteiner2 .item3{
+    width: 458px;
+    height: 658px;
+    background-image: url(../photos/photo18.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+}
+
+.conteiner2 .div2{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.conteiner2 .item4{
+    width: 458px;
+    height: 658px;
+    background-image: url(../photos/photo16.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+}
+
+.conteiner2 .item5{
+    width: 458px;
+    height: 658px;
+    background-image: url(../photos/photo19.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+}
+
+.conteiner2 .item6{
+    width: 458px;
+    height: 658px;
+    background-image: url(../photos/photo20.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+}
+
+.conteiner3{
+    width: 100%;
+    height: 958px;
+    font-family: font;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: url(../photos/backgroundimg3.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.conteiner3 h1{
+    font-size: 70px;
+    line-height: 70px;
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.conteiner3 p{
+    width: 950px;
+    font-size: 37px;
+    color: white;
+    font-weight: 300;
+    letter-spacing: 1px;
+    line-height: 50px;
+    margin-top: 23px;
+    margin-bottom: 130px;
+}
+
+.conteiner3 .divv{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 120px;
+}
+
+.conteiner3 button{
+    width: 282px;
+    height: 93px;
+    padding: 20px;
+    letter-spacing: 1px;
+    border-radius: 20px;
+    font-size: 32px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.conteiner3 .button1{
+    background-color: white;
+    border: none;
+}
+
+.conteiner3 .button2{
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+}
+
+
+.conteiner4{
+    width: 100%;
+    display: flex;
+    font-family: font;
+}
+
+
+.conteiner4 .photodiv{
+    width: 730px;
+    height: 880px;
+    background-image: url(../photos/barberphotoo5.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.conteiner4 .divv2{
+    width: 710px;
+    height: 880px;
+    background-color: rgb(41, 45, 55);
+    display: flex;
+    flex-direction: column;
+
+}
+
+.conteiner4 .divv2 h1{
+    font-size: 80px;
+    font-weight: 800;
+    text-align: center;
+    color: white;
+    margin-top: 30px;
+    letter-spacing: 1px;
+}
+
+.conteiner4 .divv2 input{
+    border: none;
+    margin: 20px 50px;
+}
+
+.conteiner4 .divv2 textarea{
+    border: none;
+    margin: 20px 50px;
+    width: 580px;
+    height: 172px;
+    padding: 20px;
+    font-size: 35px;
+}
+
+.conteiner4 .divv2 #name{
+    width: 580px;
+    height: 25px;
+    padding: 20px;
+    font-size: 35px;
+}
+
+.conteiner4 .divv2 #email{
+    width: 580px;
+    height: 25px;
+    padding: 20px;
+    font-size: 35px;
+}
+
+.conteiner4 .divv2 #submit{
+    width: 618px;
+    height: 65px;
+    font-size: 35px;
+    letter-spacing: 1px;
+    text-align: center;
+    border-radius: 20px;
+    color: white;
+    background-color: rgb(157, 150, 112);
+    cursor: pointer;
+}

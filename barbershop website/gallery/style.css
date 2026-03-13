@@ -1,0 +1,423 @@
+@font-face{
+    font-family: font;
+    src: url(../GoogleSansFlex-VariableFont_GRAD\,ROND\,opsz\,slnt\,wdth\,wght.ttf);
+}
+
+body{
+    margin: 0;
+}
+
+header{
+    width: 100%;
+    height: 90px;
+    font-family: font;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+header h1{
+    font-size: 40px;
+    letter-spacing: 1px;
+    color: rgb(181, 175, 147);
+    font-weight: 400;
+    align-self: center;
+    margin-left: 90px;
+    margin-right: 730px;
+}
+
+header a{
+    font-size: 23px;
+    text-decoration: none;
+}
+
+header .home{
+    color: rgb(57, 57, 57);
+}
+
+header .team{
+    color: rgb(47, 47, 47);
+}
+
+header .gallery{
+    color: rgb(181, 175, 147);
+    margin-right: 90px;
+}
+
+
+.conteiner1{
+    width: 100%;
+    height: 988px;
+    font-family: font;
+    background-image: url(../photos/backgroundimg1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.conteiner1 h1{
+    font-size: 88px;
+    font-weight: 800;
+    color: white;
+    margin: 130px 0 110px 0;
+}
+
+.conteiner1 .divv{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.conteiner1 div{
+    width: 285px;
+    height: 344px;
+    border-radius: 30px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.conteiner1 .item1{
+    background-image: url(../photos/photoiit1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.conteiner1 .item2{
+    background-image: url(../photos/photoit2.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.conteiner1 .item3{
+    background-image: url(../photos/photoit3.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.conteiner1 .item4{
+    background-image: url(../photos/photoit4.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.conteiner1 h2{
+    width: 164px;
+    height: 46px;
+    background-color: black;
+    border-radius: 5px;
+    color: white;
+    font-size: 28px;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.conteiner2{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: font;
+    background-color: rgb(41, 45, 51);
+    padding-top: 20px;
+    padding-bottom: 250px;
+    position: relative;
+}
+
+.conteiner2 h1{
+    font-size: 70px;
+    text-align: center;
+    color: white;
+    line-height: 98px;
+}
+
+.conteiner2 .divvv{
+    width: 1205px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 25px;
+    margin-left: 10px;
+    position: absolute;
+    z-index: 2;
+    top: 360px;
+}
+
+.conteiner2 .divvv div{
+    width: 380px;
+    height: 405px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+}
+
+.conteiner2 .item1{
+    background-image: url(../photos/itemPhoto1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 2px solid rgb(157, 150, 112);
+}
+
+.conteiner2 .item2{
+    background-image: url(../photos/photo47.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 2px solid rgb(157, 150, 112);
+}
+
+.conteiner2 .item3{
+    background-image: url(../photos/itemPhoto3.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 2px solid rgb(157, 150, 112);
+}
+
+.conteiner2 .item4{
+    background-image: url(../photos/photoit4.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.conteiner2 .item5{
+    background-image: url(../photos/itemPhoto4.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.conteiner2 .item6{
+    background-image: url(../photos/itemPhoto6.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.conteiner2 .item7{
+    background-image: url(../photos/photo\ 52.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.conteiner2 .item8{
+    background-image: url(../photos/photo53\ \(1\).png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.conteiner2 .item9{
+    background-image: url(../photos/photoiit1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.conteiner3{
+    width: 100%;
+    padding-top: 1150px;
+    padding-bottom: 110px;
+    background-color: rgb(157, 150, 112);
+    font-family: font;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.conteiner3 .div{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.conteiner3 .div h1{
+    font-size: 65px;
+    font-weight: 800;
+    margin: 60px 0 10px 0;
+}
+
+.conteiner3 .div1{
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-left: 40px;
+}
+
+.conteiner3 .div1 h1{
+    font-size: 37px;
+    font-weight: 100;
+    letter-spacing: 1px;
+}
+
+.conteiner3 .div1 h2{
+    font-size: 37px;
+    font-weight: 200;
+    margin-left: 12px;
+    color: rgb(181, 175, 147);
+}
+
+.conteiner3 .div1 div{
+    width: 580px;
+    height: 70px;
+    border-bottom: 1px solid rgb(181, 175, 147);
+    display: flex;
+    align-items: center;
+    padding-bottom: 5px;
+}
+
+.conteiner3 .div1 .item1{
+    gap: 225px;
+}
+
+.conteiner3 .div1 .item2{
+    gap: 118px;
+}
+
+.conteiner3 .div1 .item3{
+    gap: 154px;
+}
+
+.conteiner3 .div1 .item4{
+    gap: 183px;
+}
+
+.conteiner3 .div2{
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.conteiner3 .div2 h1{
+    font-size: 37px;
+    font-weight: 100;
+    letter-spacing: 1px;
+}
+
+.conteiner3 .div2 h2{
+    font-size: 37px;
+    font-weight: 200;
+    margin-left: 12px;
+    color: rgb(181, 175, 147);
+}
+
+.conteiner3 .div2 div{
+    width: 580px;
+    height: 70px;
+    border-bottom: 1px solid rgb(181, 175, 147);
+    display: flex;
+    align-items: center;
+    padding-bottom: 5px;
+}
+
+.conteiner3 .div2 .item1{
+    gap: 285px;
+}
+
+.conteiner3 .div2 .item2{
+    gap: 141px;
+}
+
+.conteiner3 .div2 .item3{
+    gap: 250px;
+}
+
+.conteiner3 .div2 .item4{
+    gap: 285px;
+}
+
+.conteiner4{
+    width: 100%;
+    display: flex;
+    font-family: font;
+}
+
+.conteiner4 .photodiv{
+    width: 730px;
+    height: 880px;
+    background-image: url(../photos/barberphotoo5.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.conteiner4 .divv2{
+    width: 710px;
+    height: 880px;
+    background-color: rgb(41, 45, 55);
+    display: flex;
+    flex-direction: column;
+}
+
+.conteiner4 .divv2 h1{
+    font-size: 80px;
+    font-weight: 800;
+    text-align: center;
+    color: white;
+    margin-top: 30px;
+    letter-spacing: 1px;
+}
+
+.conteiner4 .divv2 input{
+    border: none;
+    margin: 20px 50px;
+}
+
+.conteiner4 .divv2 textarea{
+    border: none;
+    margin: 20px 50px;
+    width: 580px;
+    height: 172px;
+    padding: 20px;
+    font-size: 35px;
+}
+
+.conteiner4 .divv2 #name{
+    width: 580px;
+    height: 25px;
+    padding: 20px;
+    font-size: 35px;
+}
+
+.conteiner4 .divv2 #email{
+    width: 580px;
+    height: 25px;
+    padding: 20px;
+    font-size: 35px;
+}
+
+.conteiner4 .divv2 #submit{
+    width: 618px;
+    height: 65px;
+    font-size: 35px;
+    letter-spacing: 1px;
+    text-align: center;
+    border-radius: 20px;
+    color: white;
+    background-color: rgb(157, 150, 112);
+    cursor: pointer;
+}

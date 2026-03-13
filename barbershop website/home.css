@@ -1,0 +1,1071 @@
+@font-face{
+    font-family: font;
+    src: url(./GoogleSansFlex-VariableFont_GRAD\,ROND\,opsz\,slnt\,wdth\,wght.ttf);
+}
+
+body{
+    margin: 0;
+}
+
+header{
+    width: 100%;
+    height: 90px;
+    font-family: font;
+    display: flex;
+    gap: 50px;
+}
+
+header h1{
+    font-size: 40px;
+    letter-spacing: 1px;
+    color: rgb(181, 175, 147);
+    font-weight: 400;
+    align-self: center;
+    margin-left: 90px;
+    margin-right: 730px;
+}
+
+header a{
+    font-size: 23px;
+    text-decoration: none;
+    align-self: flex-end;
+}
+
+header .home{
+    color: rgb(181, 175, 147);
+}
+
+header .team{
+    color: rgb(57, 57, 57);
+}
+
+header .gallery{
+    color: rgb(47, 47, 47);
+    margin-right: 90px;
+}
+
+.conteiner1{
+    width: 100%;
+    display: flex;
+    gap: 50px;
+    font-family: font;
+    margin-top: 20px;
+}
+
+.conteiner1 .div1{
+    height: 825px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 120px;
+}
+
+.conteiner1 .div1 h3{
+    font-size: 40px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.conteiner1 .div1 h1{
+    font-size: 65px;
+    font-weight: 900;
+    line-height: 95px;
+    margin: 0;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.conteiner1 .div1 h2{
+    font-size: 65px;
+    font-weight: 900;
+    margin: 0;
+    margin-bottom: 10px;
+    text-shadow: 0 0 1px black;
+    letter-spacing: 1px;
+}
+
+.conteiner1 .location1 img{
+    width: 27px;
+    height: 27px;
+}
+
+.conteiner1 .location2 img{
+    width: 27px;
+    height: 27px;
+}
+
+.conteiner1 .phone1 img{
+    width: 30px;
+    height: 30px;
+}
+
+.conteiner1 .phone2 img{
+    width: 30px;
+    height: 30px;
+}
+
+.conteiner1 .div1 .location1{
+    width: 400px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.conteiner1 .div1 .location2{
+    width: 400px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.conteiner1 .div1 .phone1{
+    width: 400px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.conteiner1 .div1 .phone2{
+    width: 400px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.conteiner1 .div1 p{
+    display: inline;
+    font-size: 22px;
+    font-weight: 300;
+    margin: 10px 0;
+    color: rgb(57, 56, 56);
+}
+
+.conteiner1 .div1 a{
+    width: 180px;
+    padding: 20px 30px;
+    font-size: 30px;
+    border: 1px solid black;
+    border-radius: 20px;
+    color: black;
+    text-decoration: none;
+    text-align: center;
+    font-weight: 600;
+    margin-top: 35px;
+}
+
+.conteiner1 .div2{
+    width: 680px;
+    height: 825px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(./photos/barber1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 35px;
+    margin-top: 50px;
+}
+
+
+.conteiner2{
+    width: 100%;
+    font-family: font;
+    display: flex;
+    gap: 100px;
+    grid-area: 30px;
+    margin-top: 90px;
+    margin-bottom: 90px;
+}
+
+.conteiner2 .item1{
+    width: 230px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 120px;
+}
+
+.conteiner2 .item1 img{
+    width: 120px;
+    height: 120px;
+}
+
+.conteiner2 .item1 p{
+    font-size: 28px;
+    letter-spacing: 1px;
+    color: rgb(18, 18, 18);
+    margin: 15px 0;
+}
+
+.conteiner2 .item1 a{
+    width: 165px;
+    padding: 17px 20px;
+    font-size: 33px;
+    background-color: black;
+    color: white;
+    border-radius: 25px;
+    text-align: center;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 5px;
+}
+
+.conteiner2 .item2{
+    width: 230px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.conteiner2 .item2 img{
+    width: 120px;
+    height: 120px;
+}
+
+.conteiner2 .item2 p{
+    font-size: 28px;
+    letter-spacing: 1px;
+    color: rgb(18, 18, 18);
+    margin: 15px 0;
+}
+
+.conteiner2 .item2 a{
+    width: 165px;
+    padding: 17px 20px;
+    font-size: 33px;
+    background-color: black;
+    color: white;
+    border-radius: 25px;
+    text-align: center;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 5px;
+}
+
+.conteiner2 .item3{
+    width: 230px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.conteiner2 .item3 img{
+    width: 120px;
+    height: 120px;
+}
+
+.conteiner2 .item3 p{
+    font-size: 28px;
+    letter-spacing: 1px;
+    color: rgb(18, 18, 18);
+    margin: 15px 0;
+}
+
+.conteiner2 .item3 a{
+    width: 165px;
+    padding: 17px 20px;
+    font-size: 33px;
+    background-color: black;
+    color: white;
+    border-radius: 25px;
+    text-align: center;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 5px;
+}
+
+.conteiner2 .item4{
+    width: 230px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.conteiner2 .item4 img{
+    width: 120px;
+    height: 120px;
+}
+
+.conteiner2 .item4 p{
+    font-size: 28px;
+    letter-spacing: 1px;
+    color: rgb(18, 18, 18);
+    margin: 15px 0;
+}
+
+.conteiner2 .item4 a{
+    width: 165px;
+    padding: 17px 20px;
+    font-size: 33px;
+    background-color: black;
+    color: white;
+    border-radius: 25px;
+    text-align: center;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 5px;
+}
+
+.conteiner3 {
+    width: 100%;
+    height: 990px;
+    background-image: url(./photos/barberphoto1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: font;
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    gap: 60px;
+}
+
+.conteiner3 .div1{
+    width: 550px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    margin-left: 110px;
+    margin-top: 180px;
+}
+
+.conteiner3 .div1 h1{
+    font-size: 65px;
+    font-weight: 800;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.conteiner3 .div1 p{
+    font-size: 25px;
+    margin: 10px 0 0 0; 
+    line-height: 40px;
+    font-weight: 500;
+}
+
+.conteiner3 .div1 ul{
+    padding-left: 15px;
+    font-size: 25px;
+    font-weight: 200;
+    color: white;
+    line-height: 35px;
+}
+
+.conteiner3 .div1 li::marker{
+    font-size: 18px;
+}
+
+.conteiner3 .div1 li{
+    padding-left: 10px;
+}
+
+
+
+.conteiner3 .div2{
+    width: 580px;
+    height: 675px;
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    flex-direction: column;
+    background-color: rgb(255, 255, 255);
+    border-radius: 30px;
+    margin-top: 220px;
+}
+
+.conteiner3 .div2 h1{
+    font-size: 50px;
+    color: rgb(181, 175, 147);
+    margin: 80px 0 30px 0;
+}
+
+.conteiner3 .div2 p{
+    color: black;
+    font-size: 27px;
+    line-height: 45px;
+    font-weight: 200;
+    letter-spacing: 4px;
+    text-align: center;
+    margin: 10px 0;
+}
+
+.conteiner3 .div2 a{
+    width: 180px;
+    padding: 20px 30px;
+    font-size: 30px;
+    border: 1px solid black;
+    border-radius: 20px;
+    color: black;
+    text-decoration: none;
+    text-align: center;
+    font-weight: 600;
+    margin-top: 25px;
+}
+
+
+.conteiner4{
+    width: 100%;
+    padding-bottom: 60px;
+    font-family: font;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.conteiner4 .div{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.conteiner4 .div h1{
+    font-size: 60px;
+    font-weight: 800;
+    margin: 70px 0 10px 0;
+}
+
+.conteiner4 .div1{
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-left: 60px;
+}
+
+.conteiner4 .div1 h1{
+    font-size: 37px;
+    font-weight: 100;
+    letter-spacing: 1px;
+}
+
+.conteiner4 .div1 h2{
+    font-size: 37px;
+    font-weight: 200;
+    margin-left: 12px;
+    color: rgb(157, 152, 117);
+}
+
+.conteiner4 .div1 .item1{
+    width: 580px;
+    height: 70px;
+    border-bottom: 1px solid rgb(165, 160, 160);
+    display: flex;
+    align-items: center;
+    gap: 225px;
+    padding-bottom: 5px;
+}
+
+.conteiner4 .div1 .item2{
+    width: 580px;
+    height: 70px;
+    border-bottom: 1px solid rgb(165, 160, 160);
+    display: flex;
+    align-items: center;
+    gap: 118px;
+    padding-bottom: 5px;
+}
+
+.conteiner4 .div1 .item3{
+    width: 580px;
+    height: 70px;
+    border-bottom: 1px solid rgb(165, 160, 160);
+    display: flex;
+    align-items: center;
+    gap: 154px;
+    padding-bottom: 5px;
+}
+
+.conteiner4 .div1 .item4{
+    width: 580px;
+    height: 70px;
+    border-bottom: 1px solid rgb(165, 160, 160);
+    display: flex;
+    align-items: center;
+    gap: 183px;
+    padding-bottom: 5px;
+}
+
+.conteiner4 .div2{
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.conteiner4 .div2 h1{
+    font-size: 37px;
+    font-weight: 100;
+    letter-spacing: 1px;
+}
+
+.conteiner4 .div2 h2{
+    font-size: 37px;
+    font-weight: 200;
+    margin-left: 12px;
+    color: rgb(157, 152, 117);
+}
+
+.conteiner4 .div2 .item1{
+    width: 580px;
+    height: 70px;
+    border-bottom: 1px solid rgb(165, 160, 160);
+    display: flex;
+    align-items: center;
+    padding-bottom: 5px;
+    gap: 285px;
+}
+
+.conteiner4 .div2 .item2{
+    width: 580px;
+    height: 70px;
+    border-bottom: 1px solid rgb(165, 160, 160);
+    display: flex;
+    align-items: center;
+    padding-bottom: 5px;
+    gap: 141px;
+}
+
+.conteiner4 .div2 .item3{
+    width: 580px;
+    height: 70px;
+    border-bottom: 1px solid rgb(165, 160, 160);
+    display: flex;
+    align-items: center;
+    padding-bottom: 5px;
+    gap: 250px;
+}
+
+.conteiner4 .div2 .item4{
+    width: 580px;
+    height: 70px;
+    border-bottom: 1px solid rgb(165, 160, 160);
+    display: flex;
+    align-items: center;
+    padding-bottom: 5px;
+    gap: 285px;
+}
+
+.conteiner5{
+    width: 100%;
+    height: 960px;
+    font-family: font;
+    background-image: url(./photos/backgroundphotoo.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.conteiner5 .div{
+    width: 100%;
+    height: 960px;
+    position: relative;
+}
+
+.conteiner5 .star{
+    position: absolute;
+    z-index: 1;
+    top: 60px;
+    left: 45px;
+}
+
+.conteiner5 .ellipse{
+    position: absolute;
+    z-index: 2;
+    top: 15px;
+    left: 80px;
+}
+
+.conteiner5 .barberphoto{
+    width: 680px;
+    height: 665px;
+    border-radius: 100%;
+    background-image: url(./photos/barberphoto2.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    position: absolute;
+    z-index: 3;
+    top: 85px;
+    left: 67px;
+}
+
+.conteiner5 .textDIV{
+    width: 655px;
+    height: 555px;
+    padding: 0 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(217, 217, 217);
+    border-radius: 50px;
+    padding-bottom: 30px;
+    position: absolute;
+    z-index: 5;
+    top: 315px;
+    right: 80px;
+}
+
+.conteiner5 .textDIV h1{
+    font-size: 58px;
+    font-weight: 800;
+    margin: 0;
+    line-height: 85px;
+}
+
+.conteiner5 .textDIV p{
+    font-size: 28px;
+    letter-spacing: 1px;
+    line-height: 40px;
+    font-weight: 200;
+    margin: 0;
+    /* align-self: flex-start; */
+}
+
+.conteiner5 .textDIV a{
+    width: 180px;
+    padding: 20px 30px;
+    font-size: 30px;
+    border: 1px solid black;
+    border-radius: 20px;
+    color: rgb(217, 217, 217);
+    background-color: black;
+    text-decoration: none;
+    text-align: center;
+    font-weight: 600;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    align-self: flex-start;
+}
+
+
+.conteiner6{
+    width: 100%;
+    height: 1200px;
+    font-family: font;
+
+    position: relative;
+}
+
+.conteiner6 .star{
+    position: absolute;
+    z-index: 2;
+    top: 90px;
+    right: 185px;
+}
+
+.conteiner6 .ellipse{
+    position: absolute;
+    z-index: 1;
+    top: 20px;
+    right: 75px;
+}
+
+.conteiner6 .barberphoto{
+    width: 760px;
+    height: 710px;
+    border-radius: 100%;
+    background-image: url(photos/barberphoto3.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    z-index: 3;
+    top: 90px;
+    right: 145px;
+}
+
+.conteiner6 .textDIV{
+    width: 745px;
+    height: 485px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 50px 20px;
+    background-color: white;
+    border-radius: 50px;
+    position: absolute;
+    z-index: 5;
+    bottom: 75px;
+    left: 60px;
+}
+
+.conteiner6 .textDIV h1{
+    font-size: 57px;
+    line-height: 80px;
+    font-weight: 800;
+    color: rgb(157, 150, 112);
+    margin-top: 10px;
+}
+
+
+.conteiner6 .textDIV a{
+    width: 180px;
+    padding: 20px 30px;
+    font-size: 30px;
+    border: 1px solid black;
+    border-radius: 20px;
+    color: black;
+    text-decoration: none;
+    text-align: center;
+    font-weight: 600;
+    margin: 60px 0 20px 0;
+}
+
+
+.conteiner7{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    font-family: font;
+    background-color: rgb(41, 45, 51);
+    padding-bottom: 150px;
+    gap: 35px;
+}
+
+.conteiner7 h1{
+    width: 100%;
+    font-size: 70px;
+    text-align: center;
+    color: white;
+}
+
+.conteiner7 .div1{
+    width: 600px;
+    height: 670px;
+    background-image: url(./photos/barberphoto4.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 50px;
+    margin-left: 30px;
+}
+
+.conteiner7 .div2{
+    width: 690px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    row-gap: 35px;
+    column-gap: 20px;
+}
+
+
+.conteiner7 .div2 div{
+    width: 300px;
+    height: 300px;
+    background-color: rgb(217, 217, 217);
+    border-radius: 50px;
+    font-size: 30px;
+    padding: 8px 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.conteiner7 .div2 p{
+    font-size: 49px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin: 40px 0 20px 0;
+}
+
+
+.conteiner8{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: font;
+    background-color: rgb(41, 45, 51);
+    padding-top: 20px;
+    padding-bottom: 250px;
+    position: relative;
+}
+
+.conteiner8 h1{
+    font-size: 70px;
+    text-align: center;
+    color: white;
+    line-height: 98px;
+}
+
+.conteiner8 .divvv{
+    width: 1190px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 25px;
+    margin-left: 10px;
+    position: absolute;
+    z-index: 2;
+    top: 375px;
+}
+
+.conteiner8 .item1{
+    width: 380px;
+    height: 405px;
+    background-image: url(./photos/itemPhoto1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+}
+
+.conteiner8 .item2{
+    width: 380px;
+    height: 405px;
+    background-image: url(./photos/itemPhoto2.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+}
+
+.conteiner8 .item3{
+    width: 380px;
+    height: 405px;
+    background-image: url(./photos/itemPhoto3.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+}
+
+.conteiner8 .item4{
+    width: 380px;
+    height: 405px;
+    background-image: url(./photos/itemPhoto4.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+}
+
+.conteiner8 .item5{
+    width: 380px;
+    height: 405px;
+    background-image: url(./photos/itemPhoto5.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+}
+
+.conteiner8 .item6{
+    width: 380px;
+    height: 405px;
+    background-image: url(./photos/itemPhoto6.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+}
+
+
+.conteiner9{
+    width: 100%;
+    padding-top: 840px;
+    padding-bottom: 100px;
+    background-color: rgb(157, 150, 112);
+    font-family: font;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.conteiner9 .con9H1{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 80px;
+    font-weight: 800;
+    color: white;
+    margin-bottom: 30px;
+}
+
+
+.conteiner9 .item1{
+    width: 585px;
+    height: 505px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border-radius: 30px;
+    position: relative;
+}
+
+.conteiner9 .item1 img{
+    position: absolute;
+    top: 20px;
+    left: 30px;
+}
+
+.conteiner9 .item1 h1{
+    font-size: 38px;
+    font-weight: 800;
+    position: absolute;
+    top: 45px;
+    left: 95px;
+}
+
+.conteiner9 .item1 .photo{
+    width: 145px;
+    height: 140px;
+    border-radius: 100%;
+    background-image: url(./photos/photoo.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 10px solid rgb(112, 224, 187);
+    position: absolute;
+    top: 20px;
+    right: 30px;
+}
+
+.conteiner9 .item1 p{
+    font-size: 35px;
+    font-weight: 200;
+    margin: 0;
+    position: absolute;
+    bottom: 40px;
+    left: 50px;
+}
+
+.conteiner9 .item2{
+    width: 585px;
+    height: 505px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border-radius: 30px;
+    position: relative;
+}
+
+.conteiner9 .item2 img{
+    position: absolute;
+    top: 20px;
+    left: 30px;
+}
+
+.conteiner9 .item2 h1{
+    font-size: 38px;
+    font-weight: 800;
+    position: absolute;
+    top: 45px;
+    left: 95px;
+}
+
+.conteiner9 .item2 .photo{
+    width: 145px;
+    height: 140px;
+    border-radius: 100%;
+    background-image: url(./photos/phottoo234.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 10px solid rgb(112, 224, 187);
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.conteiner9 .item2 p{
+    font-size: 35px;
+    font-weight: 200;
+    margin: 0;
+    position: absolute;
+    bottom: 40px;
+    left: 50px;
+}
+
+
+.conteiner10{
+    width: 100%;
+    display: flex;
+    font-family: font;
+}
+
+.conteiner10 .photodiv{
+    width: 730px;
+    height: 880px;
+    background-image: url(./photos/barberphotoo5.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.conteiner10 .divv2{
+    width: 710px;
+    height: 880px;
+    background-color: rgb(41, 45, 55);
+    display: flex;
+    flex-direction: column;
+}
+
+.conteiner10 .divv2 h1{
+    font-size: 80px;
+    font-weight: 800;
+    text-align: center;
+    color: white;
+    margin-top: 30px;
+    letter-spacing: 1px;
+}
+
+.conteiner10 .divv2 input{
+    border: none;
+    margin: 20px 50px;
+}
+
+.conteiner10 .divv2 textarea{
+    border: none;
+    margin: 20px 50px;
+    width: 580px;
+    height: 172px;
+    padding: 20px;
+    font-size: 35px;
+}
+
+.conteiner10 .divv2 #name{
+    width: 580px;
+    height: 25px;
+    padding: 20px;
+    font-size: 35px;
+}
+
+.conteiner10 .divv2 #email{
+    width: 580px;
+    height: 25px;
+    padding: 20px;
+    font-size: 35px;
+}
+
+.conteiner10 .divv2 #submit{
+    width: 618px;
+    height: 65px;
+    font-size: 35px;
+    letter-spacing: 1px;
+    text-align: center;
+    border-radius: 20px;
+    color: white;
+    background-color: rgb(157, 150, 112);
+    cursor: pointer;
+}
